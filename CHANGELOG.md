@@ -1,3 +1,27 @@
+## [1.1.37](https://github.com/ffflorian/my-timezone/compare/v1.1.36...v1.1.37) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** Bump cross-spawn from 7.0.6 to 7.1.2 ([#358](https://github.com/ffflorian/my-timezone/issues/358)) ([e9cc632](https://github.com/ffflorian/my-timezone/commit/e9cc632f5f82effd93984b261d7d709bcba5bb93))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @ffflorian/oxfmt-config from 1.5.0 to 1.5.1 ([#346](https://github.com/ffflorian/my-timezone/issues/346)) ([fc45166](https://github.com/ffflorian/my-timezone/commit/fc451664562358c0846dd79177995d8eaa9c6321))
+* **deps-dev:** Bump @ffflorian/oxlint-config from 1.2.0 to 1.2.2 ([#345](https://github.com/ffflorian/my-timezone/issues/345)) ([8285ca6](https://github.com/ffflorian/my-timezone/commit/8285ca606f3aa560457359df51d16c0d342c6529))
+* **deps-dev:** Bump @testing-library/jest-dom from 7.0.1 to 8.0.0 ([#348](https://github.com/ffflorian/my-timezone/issues/348)) ([659d045](https://github.com/ffflorian/my-timezone/commit/659d04580e26697a82f04c57ac3d5cf3cb25c2bf))
+* **deps-dev:** Bump @testing-library/user-event ([#347](https://github.com/ffflorian/my-timezone/issues/347)) ([431fba9](https://github.com/ffflorian/my-timezone/commit/431fba96b47d9edaba81f8ac9580aafa13372226))
+* **deps-dev:** Bump @types/leaflet from 1.9.22 to 1.9.23 ([#355](https://github.com/ffflorian/my-timezone/issues/355)) [ci skip] ([28b2712](https://github.com/ffflorian/my-timezone/commit/28b27123305c8e850ba9357bf109b6b52c3f81cb))
+* **deps-dev:** Bump @types/react from 19.3.0 to 19.3.3 ([#357](https://github.com/ffflorian/my-timezone/issues/357)) [ci skip] ([cbaf2e5](https://github.com/ffflorian/my-timezone/commit/cbaf2e559bbaa69d988c3e418ba097782c6043e6))
+* **deps-dev:** Bump eslint-plugin-perfectionist from 5.13.0 to 5.14.0 ([#349](https://github.com/ffflorian/my-timezone/issues/349)) ([7842665](https://github.com/ffflorian/my-timezone/commit/784266529373ad04bc32b4004f8b686c18677e64))
+* **deps-dev:** Bump lefthook from 2.2.2 to 2.2.4 ([#356](https://github.com/ffflorian/my-timezone/issues/356)) [ci skip] ([079e29c](https://github.com/ffflorian/my-timezone/commit/079e29c3167b2fd2ded2f270e2aac341dc2beee0))
+* **deps-dev:** Bump the oxc group across 1 directory with 2 updates ([#352](https://github.com/ffflorian/my-timezone/issues/352)) [ci skip] ([bb966ed](https://github.com/ffflorian/my-timezone/commit/bb966ed51c8eace7624f5e38b6911f6f32b703d6))
+* **deps-dev:** Bump the oxc group with 2 updates ([#343](https://github.com/ffflorian/my-timezone/issues/343)) ([557bda6](https://github.com/ffflorian/my-timezone/commit/557bda6b802e2e9924ea1447db3e6887a4298188))
+* **deps-dev:** Bump the vitest group with 2 updates ([#344](https://github.com/ffflorian/my-timezone/issues/344)) ([9131c71](https://github.com/ffflorian/my-timezone/commit/9131c7196b852655abe05a414c84af15eb4eda74))
+* **deps-dev:** Bump the vitest group with 2 updates ([#353](https://github.com/ffflorian/my-timezone/issues/353)) [ci skip] ([c5e69cf](https://github.com/ffflorian/my-timezone/commit/c5e69cfaa444a2347a74f82a065c7d827ecaed23))
+* **deps-dev:** Bump vite from 8.3.8 to 8.4.0 ([#354](https://github.com/ffflorian/my-timezone/issues/354)) [ci skip] ([6be292e](https://github.com/ffflorian/my-timezone/commit/6be292eec15a9fdeaf1a28eacd2b27fe47318cb1))
+* **deps:** bump yarn to version 4.19.0 ([#350](https://github.com/ffflorian/my-timezone/issues/350)) [ci skip] ([ec55c59](https://github.com/ffflorian/my-timezone/commit/ec55c59cf9e5d1aaa67c4fba668005bac5a9df75))
+* Group [@ffflorian](https://github.com/ffflorian) dependency updates ([#351](https://github.com/ffflorian/my-timezone/issues/351)) [ci skip] ([08ba264](https://github.com/ffflorian/my-timezone/commit/08ba264e13186a091726ecb41e4e44b6e535d482))
+
 ## [1.1.36](https://github.com/ffflorian/my-timezone/compare/v1.1.35...v1.1.36) (2026-11-24)
 
 ### Bug Fixes
