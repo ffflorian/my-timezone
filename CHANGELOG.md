@@ -1,3 +1,13 @@
+## [1.1.38](https://github.com/ffflorian/my-timezone/compare/v1.1.37...v1.1.38) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** Bump node from 26.13.1-alpine to 26.14.0-alpine ([#359](https://github.com/ffflorian/my-timezone/issues/359)) ([c6b13a1](https://github.com/ffflorian/my-timezone/commit/c6b13a18193b7aa809517df7456f18b8d8f2fbdd))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @ffflorian/oxlint-config ([#360](https://github.com/ffflorian/my-timezone/issues/360)) ([c7f5ce5](https://github.com/ffflorian/my-timezone/commit/c7f5ce5793c57cacf6530fbaa196c6b4d9ebf08e))
+
 ## [1.1.37](https://github.com/ffflorian/my-timezone/compare/v1.1.36...v1.1.37) (2026-12-03)
 
 ### Bug Fixes
