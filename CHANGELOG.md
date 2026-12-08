@@ -1,3 +1,9 @@
+## [1.1.39](https://github.com/ffflorian/my-timezone/compare/v1.1.38...v1.1.39) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** Bump node from `0b8e30c` to `454d0b0` ([#361](https://github.com/ffflorian/my-timezone/issues/361)) ([fa0bb7a](https://github.com/ffflorian/my-timezone/commit/fa0bb7aa3d18917c0f125f8c78c4ba4be87545f0))
+
 ## [1.1.38](https://github.com/ffflorian/my-timezone/compare/v1.1.37...v1.1.38) (2026-12-04)
 
 ### Bug Fixes
