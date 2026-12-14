@@ -1,3 +1,21 @@
+## [1.1.40](https://github.com/ffflorian/my-timezone/compare/v1.1.39...v1.1.40) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** Bump node from 26.14.0-alpine to 26.15.0-alpine ([#368](https://github.com/ffflorian/my-timezone/issues/368)) ([841412f](https://github.com/ffflorian/my-timezone/commit/841412f2d5ee6f9bddfef62a8c9cbc07417463c6))
+
+### Continuous Integration
+
+* **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 ([#362](https://github.com/ffflorian/my-timezone/issues/362)) ([770b4fc](https://github.com/ffflorian/my-timezone/commit/770b4fc50d3684094e09e445ffa9b6fc758a2770))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @testing-library/user-event ([#364](https://github.com/ffflorian/my-timezone/issues/364)) ([cdac1ac](https://github.com/ffflorian/my-timezone/commit/cdac1aceda3484122802b135e621764267c81f98))
+* **deps-dev:** Bump @vitejs/plugin-react from 6.3.0 to 6.3.1 ([#366](https://github.com/ffflorian/my-timezone/issues/366)) ([078b56d](https://github.com/ffflorian/my-timezone/commit/078b56d3fe80d066328e8d20a4964612c351314a))
+* **deps-dev:** Bump lefthook from 2.2.4 to 2.3.1 ([#365](https://github.com/ffflorian/my-timezone/issues/365)) ([4113bd0](https://github.com/ffflorian/my-timezone/commit/4113bd0ab673d6e2dcfaf6c2b76c181c2258535b))
+* **deps-dev:** Bump the oxc group across 1 directory with 2 updates ([#363](https://github.com/ffflorian/my-timezone/issues/363)) ([619086e](https://github.com/ffflorian/my-timezone/commit/619086e9aa9b9a073b413302c17310ce747a58db))
+* **deps-dev:** Bump vite from 8.4.0 to 8.4.1 ([#367](https://github.com/ffflorian/my-timezone/issues/367)) ([a61cc1a](https://github.com/ffflorian/my-timezone/commit/a61cc1ae246f8a7223ff57b5f2f63eb6e6d1ffab))
+
 ## [1.1.39](https://github.com/ffflorian/my-timezone/compare/v1.1.38...v1.1.39) (2026-12-08)
 
 ### Bug Fixes
