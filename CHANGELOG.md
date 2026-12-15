@@ -1,3 +1,9 @@
+## [1.1.41](https://github.com/ffflorian/my-timezone/compare/v1.1.40...v1.1.41) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** Bump nginx to 1.31.11 ([1598f02](https://github.com/ffflorian/my-timezone/commit/1598f02b23c4185abe3fc29cfa0bf49aa9b124e7))
+
 ## [1.1.40](https://github.com/ffflorian/my-timezone/compare/v1.1.39...v1.1.40) (2026-12-14)
 
 ### Bug Fixes
