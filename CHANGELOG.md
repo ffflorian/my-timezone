@@ -1,3 +1,17 @@
+## [1.1.42](https://github.com/ffflorian/my-timezone/compare/v1.1.41...v1.1.42) (2026-12-18)
+
+### Bug Fixes
+
+* **deps:** Bump semver from 7.7.4 to 7.8.6 ([#374](https://github.com/ffflorian/my-timezone/issues/374)) ([e5e55fc](https://github.com/ffflorian/my-timezone/commit/e5e55fc32a4010326aeba315a38f29ea79304145))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @testing-library/user-event ([#373](https://github.com/ffflorian/my-timezone/issues/373)) ([36e6486](https://github.com/ffflorian/my-timezone/commit/36e64863f6841044eaa8594f87e13d82632e4828))
+* **deps-dev:** Bump jsdom from 31.0.1 to 31.2.0 ([#372](https://github.com/ffflorian/my-timezone/issues/372)) ([6731ad5](https://github.com/ffflorian/my-timezone/commit/6731ad5e21c040da7ff9cf0b6f148d84a8db2af3))
+* **deps-dev:** Bump lefthook from 2.3.1 to 2.3.2 ([#370](https://github.com/ffflorian/my-timezone/issues/370)) ([950e730](https://github.com/ffflorian/my-timezone/commit/950e730654748024c90f1e4e47e6bbaab845e1ad))
+* **deps-dev:** Bump the oxc group with 2 updates ([#369](https://github.com/ffflorian/my-timezone/issues/369)) ([967d9b5](https://github.com/ffflorian/my-timezone/commit/967d9b512c99a903c898b6b8bcb631e91f06305d))
+* **deps-dev:** Bump vite from 8.4.1 to 8.4.2 ([#371](https://github.com/ffflorian/my-timezone/issues/371)) ([725d5b1](https://github.com/ffflorian/my-timezone/commit/725d5b192cb4bc01651774bc7cd777f6656c1523))
+
 ## [1.1.41](https://github.com/ffflorian/my-timezone/compare/v1.1.40...v1.1.41) (2026-12-15)
 
 ### Bug Fixes
