@@ -1,3 +1,13 @@
+## [1.1.43](https://github.com/ffflorian/my-timezone/compare/v1.1.42...v1.1.43) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** Bump node from 26.15.0-alpine to 26.15.1-alpine ([#376](https://github.com/ffflorian/my-timezone/issues/376)) ([a6e63e3](https://github.com/ffflorian/my-timezone/commit/a6e63e3e541096a120dc85957f25be548207e61a))
+
+### Continuous Integration
+
+* add weekly image rebuild ([#375](https://github.com/ffflorian/my-timezone/issues/375)) ([c899329](https://github.com/ffflorian/my-timezone/commit/c89932942b5cf9998f551d089e1eb7268e42eb81))
+
 ## [1.1.42](https://github.com/ffflorian/my-timezone/compare/v1.1.41...v1.1.42) (2026-12-18)
 
 ### Bug Fixes
